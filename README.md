@@ -6,6 +6,8 @@
 [![Pico.css v2](https://img.shields.io/badge/Pico.css-v2_Dark_Mode-3b82f6?style=for-the-badge)](https://picocss.com/)
 [![htmx v2](https://img.shields.io/badge/htmx-v2_Dynamic_DOM-f59e0b?style=for-the-badge)](https://htmx.org/)
 
+.
+
 ---
 
 ### 🌐 Live Interactive Web Simulator
