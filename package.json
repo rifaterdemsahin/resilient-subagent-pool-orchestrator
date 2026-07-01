@@ -1,0 +1,27 @@
+{
+  "name": "resilient-subagent-pool-orchestrator",
+  "version": "1.0.0",
+  "description": "Architectural Demonstration Project for Claude AI Architect Exam: Resilient Subagent Pool Orchestration vs. Naive Anti-Pattern",
+  "type": "module",
+  "main": "demo.js",
+  "scripts": {
+    "start": "node demo.js",
+    "naive": "node demo.js --naive",
+    "resilient": "node demo.js --resilient",
+    "test": "node demo.js"
+  },
+  "keywords": [
+    "claude",
+    "ai-architect",
+    "subagent",
+    "orchestrator",
+    "resilience",
+    "circuit-breaker",
+    "token-efficiency"
+  ],
+  "author": "Rifat Erdem Sahin & Gemini 3.1 Pro (High)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

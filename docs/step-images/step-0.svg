@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="100%" height="100%" style="background:#0f172a; font-family:'Inter',system-ui,sans-serif;">
+  <defs>
+    <linearGradient id="g-red" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ef4444"/><stop offset="100%" stop-color="#b91c1c"/></linearGradient>
+    <linearGradient id="g-green" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#059669"/></linearGradient>
+  </defs>
+
+  <rect x="200" y="20" width="500" height="46" rx="23" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="450" y="49" fill="#38bdf8" font-size="18" font-weight="bold" text-anchor="middle">🚀 STEP 0: THE CORE ARCHITECTURAL BOTTLENECK</text>
+
+  <!-- Left: Naive Problem -->
+  <g transform="translate(50, 100)">
+    <rect width="380" height="360" rx="16" fill="#1e293b" stroke="#ef4444" stroke-width="2"/>
+    <rect width="380" height="45" rx="16" fill="url(#g-red)"/>
+    <text x="190" y="29" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle">❌ NAIVE ANTI-PATTERN</text>
+    <text x="20" y="80" fill="#f87171" font-size="14" font-weight="bold">💥 Unhandled Exception Bubbling:</text>
+    <text x="20" y="110" fill="#cbd5e1" font-size="13">• Subagents throw raw HTTP 429/504 errors.</text>
+    <text x="20" y="135" fill="#cbd5e1" font-size="13">• Errors bubble directly up to the Coordinator.</text>
+    <text x="20" y="160" fill="#cbd5e1" font-size="13">• Coordinator forced to re-prompt & re-plan from scratch.</text>
+    <rect x="30" y="190" width="320" height="80" rx="8" fill="#450a0a" stroke="#ef4444"/>
+    <text x="190" y="220" fill="#fca5a5" font-size="14" font-weight="bold" text-anchor="middle">⚠️ Context Window Pollution</text>
+    <text x="190" y="245" fill="#fee2e2" font-size="12" text-anchor="middle">+58,000 Wasted Input Tokens (~300% Overhead!)</text>
+    <text x="190" y="310" fill="#ef4444" font-size="15" font-weight="bold" text-anchor="middle">💥 Cascade Failure & Latency Spike</text>
+  </g>
+
+  <!-- Right: Resilient Solution -->
+  <g transform="translate(470, 100)">
+    <rect width="380" height="360" rx="16" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+    <rect width="380" height="45" rx="16" fill="url(#g-green)"/>
+    <text x="190" y="29" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle">✅ RESILIENT SOLUTION</text>
+    <text x="20" y="80" fill="#34d399" font-size="14" font-weight="bold">🛡️ Local Error Coalescing & Seams:</text>
+    <text x="20" y="110" fill="#cbd5e1" font-size="13">• Subagents trap transient faults locally.</text>
+    <text x="20" y="135" fill="#cbd5e1" font-size="13">• Exponential backoff + jitter resolve timeouts.</text>
+    <text x="20" y="160" fill="#cbd5e1" font-size="13">• Duck-typed Structured Escalation for fatal halts.</text>
+    <rect x="30" y="190" width="320" height="80" rx="8" fill="#064e3b" stroke="#10b981"/>
+    <text x="190" y="220" fill="#6ee7b7" font-size="14" font-weight="bold" text-anchor="middle">🎯 100% Coordinator Decoupling</text>
+    <text x="190" y="245" fill="#d1fae5" font-size="12" text-anchor="middle">Zero Unhandled Bubbling! 56.5% Input Token Savings!</text>
+    <text x="190" y="310" fill="#10b981" font-size="15" font-weight="bold" text-anchor="middle">⚡ Ultra-Fast 0-Intervention Execution</text>
+  </g>
+</svg>

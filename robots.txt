@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rifaterdemsahin.github.io/resilient-subagent-pool-orchestrator/sitemap.xml
